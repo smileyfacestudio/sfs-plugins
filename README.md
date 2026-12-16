@@ -13,6 +13,7 @@ Each download is the whole plugin. Until you add a license, the sound dips for a
 | [Tessera](https://www.smileyface.studio/tessera) | Glitches on the beat | [1.0.0](https://github.com/smileyfacestudio/sfs-plugins/releases/tag/tessera-v1.0.0) |
 | [Lustra](https://www.smileyface.studio/lustra) | Four-knob modulation: phaser, flanger, chorus and doubler | [1.0.0](https://github.com/smileyfacestudio/sfs-plugins/releases/tag/lustra-v1.0.0) |
 | [Ferroform](https://www.smileyface.studio/ferroform) | A filter made of liquid | [1.0.0](https://github.com/smileyfacestudio/sfs-plugins/releases/tag/ferroform-v1.0.0) |
+| [Hamon](https://www.smileyface.studio/namm) | An opto compressor on one knob. Free, no license needed | [1.0.0](https://github.com/smileyfacestudio/sfs-plugins/releases/tag/hamon-v1.0.0) |
 
 macOS 11 or later, Apple silicon and Intel. AU, VST3 and a standalone app in every zip, signed and notarized. Open READ ME FIRST in the zip to install.
 
